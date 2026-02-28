@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Warning</title>
+
+<style>
+
+/* Background blinking animation */
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, sans-serif;
+    animation: blink 0.5s infinite;
+}
+
+/* Red Black blink */
+/* @keyframes blink{
+    0%{ background-color: red; }
+    50%{ background-color: black; }
+    100%{ background-color: red; }
+} */
+
+/* Warning box */
+.warning-box{
+    background: rgba(0,0,0,0.8);
+    color:white;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 20px red;
+    width:500px;
+    max-width:90%;
+}
+
+/* Heading */
+.warning-box h1{
+    color:red;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+/* Paragraph */
+.warning-box p{
+    font-size:18px;
+    line-height:1.5;
+}
+
+/* Button */
+a{
+    padding:12px 30px;
+    font-size:18px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+a:hover{
+    background:darkred;
+}
+
+
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+@media (max-width: 1024px){
+
+    .warning-box{
+        width:70%;
+        padding:30px;
+    }
+
+    .warning-box h1{
+        font-size:28px;
+    }
+
+    .warning-box p{
+        font-size:30px;
+    }
+
+    button{
+        font-size:16px;
+        padding:10px 25px;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 768px){
+
+    .warning-box{
+        width:85%;
+        padding:25px;
+    }
+
+    .warning-box h1{
+        font-size:24px;
+    }
+
+    .warning-box p{
+        font-size:15px;
+    }
+
+    button{
+        font-size:15px;
+        padding:10px 20px;
+    }
+
+}
+
+
+/* Small Mobile */
+@media (max-width: 480px){
+
+    .warning-box{
+        width:90%;
+        padding:20px;
+    }
+
+    .warning-box h1{
+        font-size:20px;
+    }
+
+    .warning-box p{
+        font-size:14px;
+    }
+
+    a{
+        font-size:14px;
+        padding:8px 18px;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Siren sound -->
+<audio id="siren" autoplay loop>
+    <source src="https://www.soundjay.com/misc/sounds/siren.wav" type="audio/wav">
+</audio>
+
+<div class="warning-box">
+
+    <h1>⚠ WARNING ⚠</h1>
+
+    <p>
+       "The Project section has not been added yet.<br><br>Please click the OK button."
+    </p>
+
+    <br>
+
+    <a href="./Home.html">OK</a>
+</div>
+
+</body>
+</html>
